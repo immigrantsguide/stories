@@ -923,6 +923,16 @@ font-size='30' font-weight='900' fill='white'&gt;VK&lt;/text&gt;
     */
 
     const storiesData = [
+        {
+        id: "candleneverdied",
+        category: "horror",
+        icon: "👻",
+        cover: "assets/candlenever.png",
+        minutes: 25,
+        title: { en: "CANDLE NEVER DIES" },
+        description: { en: "This time, she was not protecting anyone. She was waiting. The village had finally fallen asleep. And the witch had finally awakened.", te: "This time, she was not protecting anyone. She was waiting. The village had finally fallen asleep. And the witch had finally awakened." },
+        body: { en: ["Choose an episode of THE CANDLE NEVER DIES to begin reading."], te: ["Choose an episode of THE CANDLE NEVER DIES to begin reading."] }
+      },
       {
         id: "NISHAACHARUDU",
         category: "horror",
@@ -1494,6 +1504,10 @@ font-size='30' font-weight='900' fill='white'&gt;VK&lt;/text&gt;
     }
 
     function openStory(id) {
+      if(id === "candleneverdied") {
+        window.location.href = "candleneverdied/index.html";
+        return;
+      }
       if(id === "NISHAACHARUDU") {
         window.location.href = "NISHAACHARUDU/index.html";
         return;
